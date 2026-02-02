@@ -1,0 +1,17 @@
+[project]
+name = "rag-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.2.7",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-huggingface>=1.2.0",
+    "langchain-openai>=1.1.7",
+    "langchain-text-splitters>=1.1.0",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.2",
+    "wikipedia>=1.4.0",
+]
