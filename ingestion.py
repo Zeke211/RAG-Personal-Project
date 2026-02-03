@@ -101,7 +101,7 @@ def main():
     # for now we will use chunk size of 800 characters and no overlap and not tokens yet
     chunks = split_documents(documents, chunk_size=800, chunk_overlap=0)
     # we now need to store these chunks in a vector database
-    vectorstore = create_vector_store(chunks,use_openai=False)
+    vectorstore = create_vector_store(chunks,use_openai=True)
 
 if __name__=="__main__":
     main()
